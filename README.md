@@ -1,4 +1,4 @@
-# Kafka Streaming Lab
+# Kafka Streaming Lab.
 
 **Exploring Distributed Event Streaming | Real-Time Data Engineering | Event-Driven Architecture**
 
@@ -63,4 +63,4 @@ Architecture diagrams, implementation details, experiments, and practical exampl
 
 ---
 
-**Building a deeper understanding of distributed streaming systems, one engineering challenge at a time.**
+**Building a deeper understanding of distributed streaming systems, one engineering challenge at a time**
