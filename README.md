@@ -1,6 +1,4 @@
-# Kafka Streaming Lab.
-
-**Exploring Distributed Event Streaming | Real-Time Data Engineering | Event-Driven Architecture**
+**Exploring Distributed Event Streaming | Real-Time Data Engineering | Event-Driven Architecture usinf kafka**
 
 This repository is dedicated to exploring Apache Kafka and the engineering concepts behind reliable, scalable, and fault-tolerant event streaming systems.
 
